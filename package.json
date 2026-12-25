@@ -1,0 +1,15 @@
+{
+  "name": "marsa-pay",
+  "version": "3.0.0",
+  "private": true,
+  "description": "Marsa Pay, a demo payment service. Not a real company.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/run.js",
+    "try": "node test/run.js --serve"
+  },
+  "engines": {
+    "node": ">=24.8"
+  }
+}

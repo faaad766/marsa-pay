@@ -1,0 +1,8 @@
+{
+  "stored": {
+    "module": "./src/store.js",
+    "list": "all",
+    "save": "save",
+    "field": "sealedKey"
+  }
+}
